@@ -1,6 +1,6 @@
 # Hi, I'm Yavan Sakhare 👋
 
-### Aspiring Data Analyst | Python | SQL | Excel | Power BI
+###  Data Analyst | Python | SQL | Excel | Power BI
 
 Welcome to my GitHub profile!
 
