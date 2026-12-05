@@ -133,3 +133,49 @@ My goal is to become a Data Analyst and use data to solve real-world business pr
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h1 align="center">Hi 👋, I'm Yavan Sakhare</h1>
+<h3 align="center">A Passionate Data Analyst from India</h3>
+
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=yavancodes&label=Profile%20views&color=0e75b6&style=flat" alt="yavancodes" /> </p>
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yavancodes" alt="yavancodes" /></a> </p>
+
+- 🔭 I’m currently working on [E-commerce-Sales-Analytics-Dashboard](https://github.com/yavancodes/Ecommerce-Sales-Analytics-Dashboard?utm_source=chatgpt.com)
+
+- 🌱 I’m currently learning **Advanced SQL, Python, Power BI**
+
+- 👯 I’m looking to collaborate on [Supply-Chain & Inventory-Analytics-Dashboard](https://github.com/yavancodes/Supply-Chain-Inventory-Analytics-Dashboard?utm_source=chatgpt.com)
+
+- 🤝 I’m looking for help with [Supply-Chain & Inventory-Analytics-Dashboard](https://github.com/yavancodes/Supply-Chain-Inventory-Analytics-Dashboard?utm_source=chatgpt.com)
+
+- 💬 Ask me about **SQL, Python, Data Analytics, Power BI**
+
+- 📫 How to reach me **yavansakhare620@gmail.com**
+
+- ⚡ Fun fact **I enjoy solving data problems and learning new technologies.**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/www.linkedin.com/in/yavansakhare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/yavansakhare" height="30" width="40" /></a>
+<a href="https://instagram.com/a1_sakhare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="a1_sakhare" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=yavancodes&show_icons=true&locale=en&layout=compact" alt="yavancodes" /></p>
+
+
