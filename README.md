@@ -1,3 +1,153 @@
+
+<h1 align="center">Hi 👋, I'm Yavan Sakhare</h1>
+
+<h3 align="center">Aspiring Data Analyst | SQL | Python | Excel | Power BI</h3>
+
+<p align="center">
+  Transforming raw data into meaningful insights through data analysis,
+  visualization, and business problem-solving.
+</p>
+
+<p align="center">
+  <a href="https://github.com/yavancodes">
+    <img src="https://komarev.com/ghpvc/?username=yavancodes&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 📊 Aspiring Data Analyst passionate about data-driven decision-making.
+- 🔭 Working on E-commerce Sales and Supply Chain Analytics projects.
+- 🌱 Currently learning Advanced SQL, Python, and Power BI.
+- 💬 Ask me about SQL, Python, Data Analytics, and Power BI.
+- 🎯 My goal is to turn complex data into actionable business insights.
+- 📫 Reach me at: **yavansakhare620@gmail.com**
+
+---
+
+## 🛠️ Technical Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" alt="Technical Skills"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+</p>
+
+---
+
+## 📌 Featured Projects
+
+### 1. E-commerce Sales Analytics Dashboard
+
+An end-to-end analytics project focused on sales performance,
+product trends, and customer purchasing patterns.
+
+**Tools:** Python, MySQL, Excel, Pandas, Matplotlib
+
+- Analyzed 120 sample orders.
+- Explored sales and order trends.
+- Evaluated product and category performance.
+- Created data visualizations to communicate insights.
+
+🔗 [View Project Repository](https://github.com/yavancodes/Ecommerce-Sales-Analytics-Dashboard)
+
+### 2. Supply Chain & Inventory Analytics Dashboard
+
+An analytics project focused on supply chain operations,
+inventory levels, and supplier performance.
+
+**Tools:** Python, SQLite, Power BI, Pandas, NumPy
+
+- Analyzed 500 order records.
+- Examined supplier and warehouse performance.
+- Explored inventory and reorder requirements.
+- Created a Power BI dashboard for reporting.
+
+🔗 [View Project Repository](https://github.com/yavancodes/Supply-Chain-Inventory-Analytics-Dashboard)
+
+---
+
+## 📈 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yavancodes&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yavancodes&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yavancodes&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+---
+
+## 📊 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yavancodes&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=yavancodes&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/yavansakhare" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://instagram.com/a1_sakhare" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="mailto:yavansakhare620@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>“Turning data into insights, and insights into impact.”</i>
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Hi, I'm Yavan Sakhare 👋
 
 ###  Data Analyst | Python | SQL | Excel | Power BI
