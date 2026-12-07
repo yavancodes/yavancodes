@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm Yavan Sakhare</h1>
 
 <h3 align="center">Aspiring Data Analyst | SQL | Python | Excel | Power BI</h3>
